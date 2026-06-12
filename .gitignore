@@ -1,0 +1,42 @@
+# ===========================
+# AIMediaProcessorPro .gitignore
+# ===========================
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.spec
+*.log
+
+# PyInstaller 构建产物（大文件，不入 Git）
+# release/ 目录中的 EXE 文件通过 GitHub Releases 发布
+release/*.exe
+
+# 本地 AI 模型（太大，不入 Git）
+model_cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# 临时文件
+.frames_temp/
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 诊断/测试脚本（开发用，不上传）
+debug_*.py
+test_*.py

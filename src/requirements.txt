@@ -1,0 +1,20 @@
+# AI Media Processor Pro - Python 依赖
+# 建议使用 Python 3.9 (64位) 运行
+# pip install -r requirements.txt
+
+# 核心 UI
+Pillow>=9.0.0
+
+# 视频处理
+moviepy>=2.0.0
+opencv-python-headless>=4.0.0
+numpy>=1.20.0
+
+# 本地 AI 模型 (可选，约 1GB 下载)
+# torch>=1.9.0
+# transformers>=4.20.0
+
+# 在线 API 模式不需要额外安装依赖（使用标准库 urllib）
+
+# 翻译（使用免费 API，无需安装额外包）
+# MyMemory / Google Translate 通过 urllib 调用
